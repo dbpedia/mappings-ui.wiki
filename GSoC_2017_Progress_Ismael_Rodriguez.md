@@ -15,19 +15,19 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 
 ## Progress
 
-### Bounding Week 1 (May 8 - May 14)
+### Bonding Week 1 (May 8 - May 14)
 * Studied the current mapping workflow: studied steps, created flow diagram.
 * Analyzed potential problems while editing a mapping.
 * Analyzed how the user interacts with current system
 * Studied how RML works
 
-### Bounding Week 2 (May 15 - May 21)
+### Bonding Week 2 (May 15 - May 21)
 * Studied existing systems, their interfaces and how they interact
 * Created component diagrams of interaction of DBPedia Framework and current Mediawiki.
-* Analyzed modifications to be done in backend.
+* Analyzed modifications to be done in Backend.
 * Studied React and Redux.
 
-### Bounding Week 3 (May 22 - May 28)
+### Bonding Week 3 (May 22 - May 28)
 * Set-up development environment
 * Created UI screen mockups, navigability map, description of screens.
 * Studied how permissions system could work.
