@@ -1,1 +1,33 @@
-Welcome to the mappings-ui wiki!
+## About
+
+Name: Ismael Rodríguez
+
+Mentor: Anastasia Dimou
+
+Co-Mentors: Dimitris Kontokoskas, Wouter Maroy
+
+Github Project: [dbpedia/mappings-ui](https://github.com/dbpedia/mappings-ui)
+
+Proposal: [DBPedia Mappings Front-end Administration](https://docs.google.com/document/d/10ylUFwgj-i0BxDQ9LAbHkpanbNr9TFklgMnejSIXISg/edit?usp=sharing)
+
+## Project Description
+Although the DBPedia Extraction Framework was adapted to support RML mappings thanks to a [project of last year GSoC](https://summerofcode.withgoogle.com/archive/2016/projects/5147656280080384/), the user interface to create mappings is still done by a MediaWiki installation, not supporting RML mappings and needing expertise on Semantic Web. The goal of the project is to create a front-end application that provides a user-friendly interface so the DBPedia community can easily view, create and administrate DBPedia mapping rules using RML. Moreover, it should also facilitate data transformations and overall DBPedia dataset generation
+
+## Progress
+
+### Bounding Week 1 (May 8 - May 14)
+* Studied the current mapping workflow: studied steps, created flow diagram.
+* Analyzed potential problems while editing a mapping.
+* Analyzed how the user interacts with current system
+* Studied how RML works
+
+### Bounding Week 2 (May 15 - May 21)
+* Studied existing systems, their interfaces and how they interact
+* Created component diagrams of interaction of DBPedia Framework and current Mediawiki.
+* Analyzed modifications to be done in backend.
+* Studied React and Redux.
+
+### Bounding Week 3 (May 22 - May 28)
+* Set-up development environment
+* Created UI screen mockups, navigability map, description of screens.
+* Studied how permissions system could work.
