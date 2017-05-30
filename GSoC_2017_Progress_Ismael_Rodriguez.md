@@ -31,3 +31,8 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 * Set-up development environment
 * Created UI screen mockups, navigability map, description of screens.
 * Studied how permissions system could work.
+
+
+## Week 1 (May 30 - June 4)
+* Adapted aqua framework to have account groups
+* Still working...
