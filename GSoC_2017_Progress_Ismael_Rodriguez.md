@@ -40,4 +40,4 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 * Changed Aqua permission system to work based on "Accounts".
 * Adapted frontend to work with desired permission system.
 * Created tests for all the new functionality.
-* Studied how frontend navigation works, how to change it
+* Modified navigation schema
