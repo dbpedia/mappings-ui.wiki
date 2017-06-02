@@ -10,6 +10,8 @@ Github Project: [dbpedia/mappings-ui](https://github.com/dbpedia/mappings-ui)
 
 Proposal: [DBPedia Mappings Front-end Administration](https://docs.google.com/document/d/10ylUFwgj-i0BxDQ9LAbHkpanbNr9TFklgMnejSIXISg/edit?usp=sharing)
 
+DBpedia Support Page profile: [https://dbpedia.atlassian.net/wiki/display/~ismaro.394](ismaro.394)
+
 ## Project Description
 Although the DBPedia Extraction Framework was adapted to support RML mappings thanks to a [project of last year GSoC](https://summerofcode.withgoogle.com/archive/2016/projects/5147656280080384/), the user interface to create mappings is still done by a MediaWiki installation, not supporting RML mappings and needing expertise on Semantic Web. The goal of the project is to create a front-end application that provides a user-friendly interface so the DBPedia community can easily view, create and administrate DBPedia mapping rules using RML. Moreover, it should also facilitate data transformations and overall DBPedia dataset generation
 
