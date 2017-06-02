@@ -34,5 +34,7 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 
 
 ## Week 1 (May 30 - June 4)
-* Adapted aqua framework to have account groups
-* Still working...
+* Adapted aqua framework to have account groups.
+* Changed Aqua permission system to work based on "Accounts".
+* Adapted frontend to work with desired permission system.
+* Created tests for all the new functionality.
