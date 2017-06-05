@@ -41,3 +41,6 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 * Adapted frontend to work with desired permission system.
 * Created tests for all the new functionality.
 * Modified navigation schema
+
+## Week 2 (June 5 - June 11)
+* Modifying navigation schema and navbar, change depending on user permissions.
