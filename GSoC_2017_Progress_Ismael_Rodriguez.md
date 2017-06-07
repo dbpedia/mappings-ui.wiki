@@ -43,4 +43,4 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 * Modified navigation schema
 
 ## Week 2 (June 5 - June 11)
-* Modifying navigation schema and navbar, change depending on user permissions.
+* Modified navigation schema and navbar, change depending on user permissions.
