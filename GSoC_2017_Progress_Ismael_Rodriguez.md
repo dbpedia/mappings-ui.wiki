@@ -45,3 +45,4 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 ## Week 2 (June 5 - June 11)
 * Modified navigation schema and navbar, change depending on user permissions.
 * Integration with Travis CI and Heroku.
+* Final exams week, not much time...
