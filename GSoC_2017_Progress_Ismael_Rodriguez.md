@@ -46,3 +46,13 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 * Modified navigation schema and navbar, change depending on user permissions.
 * Integration with Travis CI and Heroku.
 * Final exams week, not much time...
+
+
+## Week 3 (June 12 - June 18)
+* Monday 12: Finals
+* Tuesday 13: Finals
+* Wednesday 14: Expected to add dbpedia-specific features to user profile.
+* Thursday 15: Expected to add dbpedia-specific features to account creation and admin pages.
+* Friday 16: Expected to start working on help pages.
+* Saturday 17: Expected to have very basic help pages with tests.
+* Sunday 18: Expected to set permission system for help pages.
