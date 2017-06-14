@@ -51,7 +51,7 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 ## Week 3 (June 12 - June 18)
 * Monday 12: Finals
 * Tuesday 13: Finals
-* Wednesday 14: Expected to add dbpedia-specific features to user profile.
+* Wednesday 14: Expected to add dbpedia-specific features to user profile. Done. Also, layout and style for user profile, admin user profile and signup were implemented.
 * Thursday 15: Expected to add dbpedia-specific features to account creation and admin pages.
 * Friday 16: Expected to start working on help pages.
 * Saturday 17: Expected to have very basic help pages with tests.
