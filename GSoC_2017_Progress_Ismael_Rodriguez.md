@@ -52,7 +52,7 @@ Although the DBPedia Extraction Framework was adapted to support RML mappings th
 * Monday 12: Finals
 * Tuesday 13: Finals
 * Wednesday 14: Expected to add dbpedia-specific features to user profile. Done. Also, layout and style for user profile, admin user profile and signup were implemented.
-* Thursday 15: Expected to add dbpedia-specific features to account creation and admin pages.
-* Friday 16: Expected to start working on help pages.
-* Saturday 17: Expected to have very basic help pages with tests.
-* Sunday 18: Expected to set permission system for help pages.
+* Thursday 15: Expected to change mappings language to dropdown, finish changing structure of profile pages.
+* Friday 16: Expected to change layout of account search page.
+* Saturday 17: Expected to change layout of group search page.
+* Sunday 18: Expected to finish tests about profile and admin pages.
