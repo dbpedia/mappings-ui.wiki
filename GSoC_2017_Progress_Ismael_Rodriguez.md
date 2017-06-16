@@ -69,7 +69,7 @@ Saturday 17:
 * Expected: Read documentation about React and Testing. Finish tests about profile and admin pages. 
 
 Sunday 18:
-*Expected: read documentation about Docker.
+* Expected: read documentation about Docker.
 
 ## Week 4 (June 19 - June 25)
 * Expected: implement help pages, docker container, and tests. 1st deliverable ready.
