@@ -63,12 +63,13 @@ Thursday 15:
 
 Friday 16: 
 * Expected: change layout of account search page to prototype's proposed.
+* Done: yes. In addition, changed layout of group search page to prototype's proposed.
 
 Saturday 17: 
-* Expected: change layout of group search page to prototype's proposed.
+* Expected: Read documentation about React and Testing. Finish tests about profile and admin pages. 
 
 Sunday 18:
-*Expected: finish tests about profile and admin pages.
+*Expected: read documentation about Docker.
 
 ## Week 4 (June 19 - June 25)
 * Expected: implement help pages, docker container, and tests. 1st deliverable ready.
