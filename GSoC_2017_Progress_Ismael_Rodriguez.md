@@ -66,10 +66,10 @@ Friday 16:
 * Done: yes. In addition, changed layout of group search page to prototype's proposed.
 
 Saturday 17: 
-* Expected: Read documentation about React and Testing. Finish tests about profile and admin pages. 
+* Expected:  Finish tests about profile and admin pages. Document how permission system works in Github. 
 
 Sunday 18:
-* Expected: read documentation about Docker.
+* Expected: read documentation about React, Docker and Testing.
 
 ## Week 4 (June 19 - June 25)
 * Expected: implement help pages, docker container, and tests. 1st deliverable ready.
