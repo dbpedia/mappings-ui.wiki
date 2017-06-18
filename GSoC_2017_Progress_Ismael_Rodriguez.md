@@ -67,6 +67,7 @@ Friday 16:
 
 Saturday 17: 
 * Expected:  Finish tests about profile and admin pages. Document how permission system works in Github. 
+* Done: yes. In addition, implemented backend of help pages and tests.
 
 Sunday 18:
 * Expected: read documentation about React, Docker and Testing.
