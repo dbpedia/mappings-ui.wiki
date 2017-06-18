@@ -70,7 +70,8 @@ Saturday 17:
 * Done: yes. In addition, implemented backend of help pages and tests.
 
 Sunday 18:
-* Expected: read documentation about React, Docker and Testing.
+* Expected: Implement help pages list.
+* Done: yes. In addition, the page edition screen is almost finished.
 
 ## Week 4 (June 19 - June 25)
 * Expected: implement help pages, docker container, and tests. 1st deliverable ready.
