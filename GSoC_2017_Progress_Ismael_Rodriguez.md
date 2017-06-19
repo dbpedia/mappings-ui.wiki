@@ -74,4 +74,31 @@ Sunday 18:
 * Done: yes. In addition, the page edition screen is almost finished.
 
 ## Week 4 (June 19 - June 25)
-* Expected: implement help pages, docker container, and tests. 1st deliverable ready.
+
+Monday 19:
+* Expected: 
+* Done:
+
+Tuesday 20:
+* Expected: 
+* Done:
+
+Wednesday 21:
+* Expected: 
+* Done:
+
+Thursday 22:
+* Expected: 
+* Done:
+
+Friday 23:
+* Expected: 
+* Done:
+
+Saturday 24:
+* Expected: 
+* Done:
+
+Sunday 25:
+* Expected: 
+* Done:
