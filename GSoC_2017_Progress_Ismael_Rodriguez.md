@@ -84,7 +84,7 @@ Tuesday 20:
 * Done:
 
 Wednesday 21:
-* Expected: Finish page visualization tests and fully integration pages with frontend.
+* Expected: Finish page visualization tests and fully integration pages with frontend (Navbar, urls...)
 * Done:
 
 Thursday 22: 
