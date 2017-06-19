@@ -76,29 +76,29 @@ Sunday 18:
 ## Week 4 (June 19 - June 25)
 
 Monday 19:
-* Expected: 
-* Done:
+* Expected: Finish page edition screen layout, behavior and tests.
+* Done: yes.
 
 Tuesday 20:
-* Expected: 
+* Expected: Implement basic page visualization and markdown rendering.
 * Done:
 
 Wednesday 21:
-* Expected: 
+* Expected: Finish page visualization tests and fully integration pages with frontend.
 * Done:
 
-Thursday 22:
-* Expected: 
+Thursday 22: 
+* Expected: Research about docker, make docker container of application.
 * Done:
 
-Friday 23:
-* Expected: 
+Friday 23: 
+* Expected: Review tests and complete them. Document system API.
 * Done:
 
 Saturday 24:
-* Expected: 
+* Expected: Document needed API from backend for next deliverable.
 * Done:
 
 Sunday 25:
-* Expected: 
+* Expected: Finish documentation of needed API. Plan and document steps of next deliverable.
 * Done:
