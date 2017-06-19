@@ -77,14 +77,14 @@ Sunday 18:
 
 Monday 19:
 * Expected: Finish page edition screen layout, behavior and tests.
-* Done: yes.
+* Done: yes. In addition, implemented preview of markdown in editing page, and very basic visualization page.
 
 Tuesday 20:
-* Expected: Implement basic page visualization and markdown rendering.
+* Expected: Implement basic page visualization and markdown rendering. Visibility behaviour.
 * Done:
 
 Wednesday 21:
-* Expected: Finish page visualization tests and fully integration pages with frontend (Navbar, urls...)
+* Expected: Finish page visualization tests and fully integration pages with frontend (Navbar, edit button hidden for not admins, home page protection)
 * Done:
 
 Thursday 22: 
