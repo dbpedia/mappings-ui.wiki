@@ -81,11 +81,11 @@ Monday 19:
 
 Tuesday 20:
 * Expected: Implement basic page visualization and markdown rendering. Visibility behaviour.
-* Done:
+* Done: Yes.
 
 Wednesday 21:
 * Expected: Finish page visualization tests and fully integration pages with frontend (Navbar, edit button hidden for not admins, home page protection)
-* Done:
+* Done: Yes. Also added some sample help posts.
 
 Thursday 22: 
 * Expected: Research about docker, make docker container of application.
