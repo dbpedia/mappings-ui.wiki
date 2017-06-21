@@ -88,7 +88,7 @@ Wednesday 21:
 * Done: Yes. Also added some sample help posts.
 
 Thursday 22: 
-* Expected: Research about docker, make docker container of application.
+* Expected: Prepare meeting. Research about docker, make docker container of application.
 * Done:
 
 Friday 23: 
