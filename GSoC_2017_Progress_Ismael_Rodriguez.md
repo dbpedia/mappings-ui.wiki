@@ -96,7 +96,7 @@ Friday 23:
 * Done:
 
 Saturday 24:
-* Expected: Document needed API from backend for next deliverable.
+* Expected: Read "Sustainable Linked Data Generation: The Case of DBpedia" paper. Document needed API from backend for next deliverable.
 * Done:
 
 Sunday 25:
