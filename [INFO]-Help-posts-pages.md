@@ -12,14 +12,15 @@ Help pages have the following properties:
 
 ## Help posts access and modification
 
-* Visualization: Everybody can visualize visible posts, even users that are not registered, and nobody can visualize not visible posts, even admins. 
+* **Visualization**: Everybody can visualize visible posts, even users that are not registered, and nobody can visualize not visible posts, even admins. They are written using Markdown and/or HTML.
 
 
-* Public List of Post: Regular registered users can access a post lists where they can see which are the visible posts in the system, and search by title. By default, this list is ordered so the more recently edited posts appear at the top.
+* **Public List of Post**: Regular registered users can access a post lists where they can see which are the visible posts in the system, and search by title. By default, this list is ordered so the more recently edited posts appear at the top.
 
-* Admin List of Post: A more complex list of posts, where also the non visible posts appears, can be accessed by admins and users with the __can-list-posts__ permission.
+* **Admin List of Post**: A more complex list of posts, where also the non visible posts appears, can be accessed by admins and users with the _can-list-posts_ permission.
 
-* Creation: Admins and users with the __can-create-posts__ permission can create new posts.
-* Edition: Admins and users with the __can-edit-posts__ permission can edit posts.
-* Deletion: Admins and users with the __can-remove-posts__ permission can remove posts.
+* **Creation**: Admins and users with the _can-create-posts_ permission can create new posts.
+* **Edition**: Admins and users with the _can-edit-posts_ permission can edit posts.
+* **Deletion**: Admins and users with the _can-remove-posts_ permission can remove posts.
+
 
