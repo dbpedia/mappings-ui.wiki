@@ -89,16 +89,16 @@ Wednesday 21:
 
 Thursday 22: 
 * Expected: Prepare meeting. Research about docker, make docker container of application.
-* Done:
+* Done: Meeting held. Changed plans, implemented a list of posts for regular users.
 
 Friday 23: 
-* Expected: Review tests and complete them. Document system API.
+* Expected: Review tests and complete them. Investigate about VoCol.
 * Done:
 
 Saturday 24:
-* Expected: Read "Sustainable Linked Data Generation: The Case of DBpedia" paper. Document needed API from backend for next deliverable.
+* Expected: Investigate about VoCol. Document needed API from backend for next deliverable.
 * Done:
 
 Sunday 25:
-* Expected: Finish documentation of needed API. Plan and document steps of next deliverable.
+* Expected: Investigate about VoCol.. Plan and document steps of next deliverable.
 * Done:
