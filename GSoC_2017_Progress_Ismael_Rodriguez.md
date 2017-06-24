@@ -95,10 +95,9 @@ Friday 23:
 * Expected: Review tests and complete them. Investigate about VoCol.
 * Done: Done. Also investigated about WebProtege.
 
-Saturday 24:
-* Expected: Investigate about VoCol. Document needed API from backend for next deliverable.
+## Week 5 (June 26 - July 2)
+
+Monday 26:
+* Expected:  Document needed API from backend for next deliverable.
 * Done:
 
-Sunday 25:
-* Expected: Investigate about VoCol. Plan and document steps of next deliverable.
-* Done:
