@@ -98,6 +98,27 @@ Friday 23:
 ## Week 5 (June 26 - July 2)
 
 Monday 26:
-* Expected:  Document needed API from backend for next deliverable.
+* Expected:  Investigate on WebProtege integration.
+* Done: Yes. Determined that WebProtege 3.0 is the best option. Installed localy, studied interface.
+
+Tuesday 27:
+* Expected: Nothing, I have to spend all day moving my stuff back from residence to home.
+
+Wednesday 28:
+* Expected: Start integrating Mappings UI with local WebProtege instance. Complete evaluation.
+* Done: 
+
+Thursday 29:
+* Expected: Continue integrating Mappings UI with local WebProtege instance. Meeting.
 * Done:
+
+Friday 30:
+* Expected: Finishing integrating Mappings UI with local WebProtege instance.
+* Done:
+
+Saturday 1:
+* Expected: Adapt WebProtege instance layout to requirements.
+* Done:
+
+
 
