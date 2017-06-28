@@ -106,7 +106,7 @@ Tuesday 27:
 
 Wednesday 28:
 * Expected: Start integrating Mappings UI with local WebProtege instance. Complete evaluation.
-* Done: 
+* Done: Yes. Integrated accounts, investigated about how ontology exporting works.
 
 Thursday 29:
 * Expected: Continue integrating Mappings UI with local WebProtege instance. Meeting.
