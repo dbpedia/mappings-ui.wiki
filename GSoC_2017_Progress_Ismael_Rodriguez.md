@@ -110,7 +110,7 @@ Wednesday 28:
 
 Thursday 29:
 * Expected: Continue integrating Mappings UI with local WebProtege instance. Meeting.
-* Done:
+* Done: Yes. Created modules for getting ontology from WebProtege and pushing to Github.
 
 Friday 30:
 * Expected: Finishing integrating Mappings UI with local WebProtege instance.
