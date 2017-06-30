@@ -113,11 +113,11 @@ Thursday 29:
 * Done: Yes. Created modules for getting ontology from WebProtege and pushing to Github.
 
 Friday 30:
-* Expected: Finishing integrating Mappings UI with local WebProtege instance.
-* Done:
+* Expected: Do automatic process of updating ontology in github and local folder when Webprotege changes.
+* Done: Yes.
 
 Saturday 1:
-* Expected: Adapt WebProtege instance layout to requirements.
+* Expected: Deploy a preliminary version of integration with WebProtege.
 * Done:
 
 
