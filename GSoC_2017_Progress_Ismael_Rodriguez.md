@@ -118,7 +118,7 @@ Friday 30:
 
 Saturday 1:
 * Expected: Deploy a preliminary version of integration with WebProtege.
-* Done:
+* Done: Yes. Github automatic pushing to be fixed on Heroku, works locally.
 
 
 
