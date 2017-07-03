@@ -120,5 +120,29 @@ Saturday 1:
 * Expected: Deploy a preliminary version of integration with WebProtege.
 * Done: Yes. Github automatic pushing to be fixed on Heroku, works locally.
 
+## Week 6 (July 3 - July 9)
+
+Monday 2:
+* Expected: Fix the github ontology pushing problem and some bugs in deployed instance.
+* Done: Yes.
+
+Tuesday 3:
+* Expected: Start implementing mapping edition list. Prepare meeting.
+* Done:
+
+Wednesday 4:
+* Expected: Implement mapping list screen. 
+* Done:
+
+Thursday 5:
+* Expected: Implement mapping edition basic screen.
+* Done:
+
+Friday 6:
+* Expected: Start implementing class and property searcher.
+* Done:
+
+
+
 
 
