@@ -128,18 +128,18 @@ Monday 2:
 
 Tuesday 3:
 * Expected: Start implementing mapping edition list. Prepare meeting.
-* Done:
+* Done: Yes.
 
 Wednesday 4:
-* Expected: Implement mapping list screen. 
-* Done:
+* Expected: Implement mapping list screen.  Have meeting.
+* Done: Partially. Had meeting, changed plans.
 
 Thursday 5:
-* Expected: Implement mapping edition basic screen.
-* Done:
+* Expected: Start implementing data structures needed for mappings.
+* Done: Yes.
 
 Friday 6:
-* Expected: Start implementing class and property searcher.
+* Expected: Finish implementing data structures needed for mappings, start with API.
 * Done:
 
 
