@@ -140,7 +140,7 @@ Thursday 5:
 
 Friday 6:
 * Expected: Finish implementing data structures needed for mappings, start with API.
-* Done:
+* Done: Yes. API for mappings almost completed.
 
 
 
