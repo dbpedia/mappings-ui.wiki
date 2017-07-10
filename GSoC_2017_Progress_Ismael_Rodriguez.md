@@ -142,7 +142,27 @@ Friday 6:
 * Expected: Finish implementing data structures needed for mappings, start with API.
 * Done: Yes. API for mappings almost completed.
 
+## Week 7 (July 10 - 16)
 
+Monday 10:
+* Expected: Finish API for mappings, and data-structures for mappings and mappings history.
+* Done: Yes. Also implemented mapping list screen.
+ 
+Tuesday 11:
+* Expected: Implement mapping list screen and load data from RML repository.
+* Done:
+
+Wednesday 12:
+* Expected: Start implementing mapping edition page, integrate Javascript Editor.
+* Done:
+
+Thursday 13:
+* Expected: Finish implementing basic version of edition page, with Javascript Editor.
+* Done:
+
+Friday 14:
+* Expected: Start implementing mapping history.
+* Done:
 
 
 
