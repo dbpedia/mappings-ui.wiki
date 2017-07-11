@@ -150,7 +150,7 @@ Monday 10:
  
 Tuesday 11:
 * Expected: Implement mapping list screen and load data from RML repository.
-* Done:
+* Done: Yes, also started implementing mapping edition page. Integrated ACE editor into post edition screen.
 
 Wednesday 12:
 * Expected: Start implementing mapping edition page, integrate Javascript Editor.
