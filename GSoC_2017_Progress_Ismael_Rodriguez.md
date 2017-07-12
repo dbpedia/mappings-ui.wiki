@@ -154,7 +154,7 @@ Tuesday 11:
 
 Wednesday 12:
 * Expected: Start implementing mapping edition page, integrate Javascript Editor.
-* Done: Yes. 
+* Done: Yes. Also, implemented wikipedia page searcher in mapping list, with fake data.
 
 Thursday 13:
 * Expected: Finish implementing basic version of edition page, with Javascript Editor.
