@@ -158,7 +158,7 @@ Wednesday 12:
 
 Thursday 13:
 * Expected: Finish implementing basic version of edition page, with Javascript Editor.
-* Done:
+* Done: Yes.
 
 Friday 14:
 * Expected: Start implementing mapping history.
