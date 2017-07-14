@@ -18,9 +18,12 @@ Every user, registered or not, can see the list of mappings and individual mappi
 
 * **can-create-mapping**: Allows to create mappings.
 * **can-edit-mapping**:  Allows to edit existing mappings.
-* **can-remove-mapping**: Allows to remove mappings (archive them).
+* **can-remove-mapping**: Allows to remove mappings (archive them, does not delete completely,is accesible through deleted mapping list).
 
 By default, these special permissions are included in each regular account, and can be disabled individually for any specific account.
 
 ## Mappings History
-Every user can view a list of previous versions of mappings and a list of deleted mappings. However, only admins and users with the *can-remove-mappings-history* can **permanently** delete a mapping from the history. That permission is not granted to regular users.
+
+Every user can view a list of previous versions of mappings and a list of deleted mappings. 
+However, only admins and users with the *can-remove-mappings-history* can **permanently** delete a mapping from the list of deleted history, therefore completely deleting it from the database.
+That permission is not granted to regular users.
