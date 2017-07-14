@@ -162,7 +162,7 @@ Thursday 13:
 
 Friday 14:
 * Expected: Start implementing mapping history.
-* Done:
+* Done: Yes, finished completely.
 
 
 
