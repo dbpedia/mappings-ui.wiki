@@ -166,3 +166,4 @@ Friday 14:
 
 
 
+## Week 8 (July 17 - July 23)
