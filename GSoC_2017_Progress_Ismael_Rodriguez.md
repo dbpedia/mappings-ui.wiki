@@ -167,3 +167,22 @@ Friday 14:
 
 
 ## Week 8 (July 17 - July 23)
+Monday 17:
+* Expected: Start implementing mappings pushing to Github.
+* Done: Yes.
+ 
+Tuesday 18:
+* Expected: Finish implementing mappings pushing to Github.
+* Done: Yes. Also improved ontology pushing, code cleaned.
+
+Wednesday 19:
+* Expected: Do admin panel to view update status. 
+* Done: Yes.
+
+Thursday 20:
+* Expected: Read papers, document github update. Meeting.
+* Done: 
+
+Friday 21:
+* Expected: Upload cleaned ontology to webprotege, finish documenting.
+* Done: 
