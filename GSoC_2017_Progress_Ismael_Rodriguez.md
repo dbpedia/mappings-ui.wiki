@@ -181,8 +181,30 @@ Wednesday 19:
 
 Thursday 20:
 * Expected: Read papers, document github update. Meeting.
-* Done: 
+* Done: Yes.
 
 Friday 21:
 * Expected: Upload cleaned ontology to webprotege, finish documenting.
+* Done: Yes. Also, started to design template input interface.
+
+## Week 9 (July 24 - July 30)
+
+Monday 24:
+* Expected: Start implementing template input interface. Do second evaluation.
+* Done: Yes.
+ 
+Tuesday 25:
+* Expected: Finish implementing first version of template input interface.
+* Done: 
+
+Wednesday 26:
+* Expected: Integrate template input interface into mapping edition screen.
+* Done: 
+
+Thursday 27:
+* Expected: Connect template input interface to Extraction Framework.
+* Done: 
+
+Friday 28:
+* Expected: Finish tests of template input interface.
 * Done: 
