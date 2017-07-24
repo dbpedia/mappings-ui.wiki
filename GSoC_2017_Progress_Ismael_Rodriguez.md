@@ -190,11 +190,11 @@ Friday 21:
 ## Week 9 (July 24 - July 30)
 
 Monday 24:
-* Expected: Start implementing template input interface. Do second evaluation.
+* Expected: Start implementing template input interface. 
 * Done: Yes.
  
 Tuesday 25:
-* Expected: Finish implementing first version of template input interface.
+* Expected: Finish implementing first version of template input interface. Do second evaluation.
 * Done: 
 
 Wednesday 26:
