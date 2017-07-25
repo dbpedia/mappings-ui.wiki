@@ -195,7 +195,7 @@ Monday 24:
  
 Tuesday 25:
 * Expected: Finish implementing first version of template input interface. Do second evaluation.
-* Done: 
+* Done: Yes, also integrated into mapping edition screen.
 
 Wednesday 26:
 * Expected: Integrate template input interface into mapping edition screen.
