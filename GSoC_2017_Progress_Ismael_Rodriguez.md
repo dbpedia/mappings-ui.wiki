@@ -199,7 +199,7 @@ Tuesday 25:
 
 Wednesday 26:
 * Expected: Integrate template input interface into mapping edition screen.
-* Done: 
+* Done: Yes. Also integrated wikipedia search box with Wikipedia API.
 
 Thursday 27:
 * Expected: Connect template input interface to Extraction Framework.
