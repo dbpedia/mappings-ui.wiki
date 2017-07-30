@@ -203,8 +203,8 @@ Wednesday 26:
 
 Thursday 27:
 * Expected: Connect template input interface to Extraction Framework.
-* Done: 
+* Done: Yes.
 
 Friday 28:
-* Expected: Finish tests of template input interface.
-* Done: 
+* Expected: Start with two-way synchronization.
+* Done: Yes.
