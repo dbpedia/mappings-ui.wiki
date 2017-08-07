@@ -208,3 +208,28 @@ Thursday 27:
 Friday 28:
 * Expected: Start with two-way synchronization.
 * Done: Yes.
+
+## Week 10 (July 31 - August 6)
+
+Monday 31:
+* Expected: Start implementing template input interface. 
+* Done: Yes.
+ 
+Tuesday 1:
+* Expected: Implement template list, extraction input.
+* Done: Yes.
+
+Wednesday 2:
+* Expected: Finish edition interface with mocked-up data.
+* Done: Yes. 
+
+Thursday 3:
+* Expected: fix bugs of github syncronization.
+* Done: Yes.
+
+## Week 11 (August 7 - August 13)
+
+August 7:
+* Expected: Finish fixing github sync bugs, add commit and message per file.
+* Done: Yes.
+ 
