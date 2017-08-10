@@ -1,4 +1,4 @@
-The Mappings UI can be configured to push to a Github repository the updated ontology and mappings files. The needed configuration is now detailed.
+The Mappings UI can be configured to push to a Github repository the updated ontology and mappings files. The needed configuration is now detailed. Note that **only master branch** of repositories is supported.
 
 ## Indicating what to run
 
@@ -19,7 +19,6 @@ Whether you decide to run the mapping updater, the ontology updater, or both, so
 * **repositoryFolder** = Absolute path. Indicates where the local copy of the repository should be stored.
 * **repositoryMappingsFolder** = Relative path inside the repository folder where the mappings should be stored.
 * **repositoryOntologyFolder** = Relative path inside the repository folder where the ontology should be stored.
-* **repositoryBranch** = Branch of the github repository to use.
 * **updateFrequencyMinutes** = Update frequency in minutes. Indicates how ofter the ontology and mappings are pushed if there has been any change.
 
 In addition, you need to set two environment variables, either using a .env file in the root of the project (recommended), or in the traditional way. Those variables are:
