@@ -7,3 +7,6 @@ When a new github repository is set, data from the UI database and such reposito
 
 ## Conflict behaviour
 Whenever there is any conflict (a change from the UI and a change from Github), the change from the UI is archived as an old mapping version, and the Github change is reflected as the active version.
+
+## Panic management
+It may be the case that the github update process hangs, or is killed by the OS. In that case, when running again, the local repository folder will be deleted, the repository will be cloned again and the documents in it will be imported to the DB. This is to avoid having inconsistent repositories.
