@@ -229,7 +229,6 @@ Thursday 3:
 
 ## Week 11 (August 7 - August 13)
 
-August 7:
+Monday 7:
 * Expected: Finish fixing github sync bugs, add commit and message per file.
 * Done: Yes.
- 
