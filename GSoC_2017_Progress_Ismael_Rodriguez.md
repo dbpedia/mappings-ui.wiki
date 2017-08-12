@@ -232,3 +232,23 @@ Thursday 3:
 Monday 7:
 * Expected: Finish fixing github sync bugs, add commit and message per file.
 * Done: Yes.
+
+Tuesday 8:
+* Expected: Fix github sync bugs, deploy new version.
+* Done: Nothing, had problems.
+
+Wednesday 9: 
+* Expected: Fix github sync bugs, deploy new version.
+* Done: Nothing, had problems. 
+
+Thursday 10:
+* Expected: Fix github sync bugs, deploy new version.
+* Done: Yes.
+
+Wednesday 9: 
+* Expected: Connected mappings UI with ontology search in EF. Implemented cache.
+* Done: Nothing, had problems. 
+
+Saturday 12:
+* Expected: Connected mappings UI with ontology search in EF. Implemented cache.
+* Done: Yes.
