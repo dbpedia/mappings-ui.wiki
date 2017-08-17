@@ -15,4 +15,6 @@ Some secrets are stored in environment variables. To make configuration easier, 
 | GITHUB_REPOSITORY_DEV | If github sync     | Github repository  mappings and/or ontology should be synced with. Development mode   |
 | MONGODB_URI |  YES    | `mongodb://` URI of the MongoDB database to use.  |
 | MONGODB_URI_DEV |  YES    | `mongodb://` URI of the MongoDB database to use. Development mode  |
+| MONGODB_WEBPROTEGE_URI |  If WebProtege ontology push    | `mongodb://` URI of the Webprotege MongoDB database.  |
+| WEBPROTEGE_URL |  If WebProtege ontology push    | HTTP url of the Webprotege instance.  |
 
