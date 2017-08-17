@@ -13,17 +13,18 @@ The main server can run the interface server, the github ontology updater, the m
 
 Whether you decide to run the mapping updater, the ontology updater, or both, some details about your github account and the repository have to be filled.
 
-* **name** = The complete name of the github account used for pushing the files.
-* **email** = The email of the github account used for pushing the files.
-* **repositoryURL** = The https URL of the github repository you want to push to.
 * **repositoryFolder** = Absolute path. Indicates where the local copy of the repository should be stored.
 * **repositoryMappingsFolder** = Relative path inside the repository folder where the mappings should be stored.
 * **repositoryOntologyFolder** = Relative path inside the repository folder where the ontology should be stored.
 * **updateFrequencyMinutes** = Update frequency in minutes. Indicates how ofter the ontology and mappings are pushed if there has been any change.
 
 In addition, you need to set two environment variables, either using a .env file in the root of the project (recommended), or in the traditional way. Those variables are:
-* GITHUB_USERNAME = username of Github account used to push files.
-* GITHUB_PASSWORD = password of Github account used to push files.
+* **GITHUB_USERNAME** = username of Github account used to push files.
+* **GITHUB_PASSWORD** = password of Github account used to push files.
+* **GITHUB_NAME**= complete name of Github account used to push files.
+* **GITHUB_EMAIL**= email of Github account used to push files.
+* **GITHUB_REPOSITORY**= the https URL of the github repository you want to push to in production mode.
+* **GITHUB_REPOSITORY_DEV**= he https URL of the github repository you want to push to in development mode.
 
 ## Mappings pushing configuration
 
@@ -36,8 +37,11 @@ The modified version is https://github.com/ismaro3/webprotege
 
 The configuration parameters that you have to change are:
 
-* **mongodb.uri** = Complete URI of Webprotege MongoDB database.
+
 * **projectID** = The ID of the project to extract the ontology from.
-* **webProtegeURL** = The URL where the WebProtege instance is running.
 * **ontologyFileBaseName** = The name of the pushed ontology files, without the extension.
 * **ontologyFormats** = The formats that will be extracted and pushed.
+
+In addition, you need to set two environment variables, either using a .env file in the root of the project (recommended), or in the traditional way. Those variables are:
+* **MONGODB_WEBPROTEGE_URI** = Complete URI of Webprotege MongoDB database.
+* **WEBPROTEGE_URL** = The URL where the WebProtege instance is running.
