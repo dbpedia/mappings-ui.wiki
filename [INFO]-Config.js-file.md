@@ -25,7 +25,7 @@ The `config.js` file contains important configuration of the Mappings UI. Here, 
 | github.updateFrequencyMinutes |Only if github sync |  How often, in minutes, github mappings sync and ontology push are performed. |
 | webProtegeIntegration.mongodb.uri | Only if WP integration | `mongodb://` URI of Webprotege DB. |
 | webProtegeIntegration.projectID | Only if WP integration | ID of WebProtege project the ontology is obtained from. |
-| webProtegeIntegration.webProtegeURL | Only if WP integration | URL where WebProtege instance can be accessed. |
+| webProtegeIntegration.webProtegeURL | Only if WP integration | URL where WebProtege instance can be accessed. If empty, button 'Edit ontology' disappears from navbar. |
 | webProtegeIntegration.ontologyFileBaseName | Only if WP integration | Name of ontology file to be pushed to repository, without extension.|
 | webProtegeIntegration.ontologyFormats |Only if WP integration |  Formats, separated by comma, the ontology will be exported. Possible formats are owx,owl,ttl,omx,ofn. |
 | nodemailer.host | Only if mail | SMTP host of email |
