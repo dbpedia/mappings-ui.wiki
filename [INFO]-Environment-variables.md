@@ -3,7 +3,8 @@ Some secrets are stored in environment variables. To make configuration easier, 
 
 | variable                         | mandatory | description |
 |:------------------------------ |:-------- |:-------- |
-| MONGODB_URI |  YES    | `mongodb://` URI of the MongoDB database to use.  |
+| MONGODB_URI |  YES (In production)   | `mongodb://` URI of the MongoDB database to use in production mode. For other modes, check config.js |
+| PORT        | YES (In production) | Port where server should run in production mode. For other modes, check config.js |
 | COOKIE_SECRET |   YES   | Secret key to encrypt cookies. At least 32 characters logn.    |
 | GITHUB_USERNAME | If github sync   | Username of github account that will push mappings and/or ontology.    |
 | GITHUB_PASSWORD | If github sync      | Password of github account that will push mappings and/or ontology.    |
